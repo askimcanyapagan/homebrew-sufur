@@ -1,6 +1,6 @@
 cask "sufur" do
-  version "1.0.0"
-  sha256 "0bcae36ecfddf854df041963fe9864ce7b0a1218a18ff4350dc7d3c584b1a975"
+  version "1.0.1"
+  sha256 "0e6bca83d07be233284d910cab69dc26c9329ae700538e0bdcb3efa3220bd558"
 
   url "https://github.com/askimcanyapagan/sufur/releases/download/v#{version}/Sufur-#{version}.dmg"
   name "Sufur"
